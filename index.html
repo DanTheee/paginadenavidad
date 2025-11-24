@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Navidad Aprendices SENA!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+
+
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="imagen/logo-sena-verde-complementario.webp" alt="SENA" class="nav-logo-img">
+                <span>SENA</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#mensaje">Mensaje</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1 class="main-title">¡Feliz Navidad Queridos Aprendices!</h1>
+            <p class="hero-subtitle"></p>
+            <p class="hero-description">Les deseamos una Navidad llena de alegría, éxito y nuevos aprendizajes</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="mensaje" class="greeting-section">
+            <div class="section-header">
+                <h2 class="section-title">Mensaje Institucional</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="message-card">
+                <h2>Mensaje Especial de Navidad</h2>
+                <p>En esta época tan especial, queremos desearles a todos nuestros aprendices una Navidad llena de:</p>
+                <ul class="wishes-list">
+                    <li>Alegría y felicidad</li>
+                    <li>Momentos mágicos en familia</li>
+                    <li>Paz y amor</li>
+                    <li>Nuevos conocimientos en el 2024</li>
+                    <li>Éxito en todos sus proyectos</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="interactive-section">
+            <button id="surprise-btn" class="christmas-btn">¡Sorpresa Navideña!</button>
+            <div id="surprise-message" class="surprise-message hidden">
+                <h3>¡Sorpresa Navideña!</h3>
+                <div class="gif-container">
+                    <img src="imagen/fcfe13b89523d4e868adba244610e9d3.gif" alt="GIF Navideño" class="surprise-gif">
+                </div>
+            </div>
+        </section>
+
+        <section class="countdown-section">
+            <h3>Días para Navidad:</h3>
+            <div id="countdown" class="countdown"></div>
+        </section>
+
+        <section id="galeria" class="gallery-section">
+            <div class="section-header">
+                <h2 class="section-title">Galería Navideña</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="carousel-container">
+                <div class="carousel">
+                    <div class="carousel-item active">
+                        <img src="imagen/DRqYWvAXUAUGRBz.jpg" alt="Árbol de Navidad del Centro" class="carousel-image">
+                        <p class="carousel-caption">Árbol de Navidad del Centro</p>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagen/untitled.jpg" alt="Graduación Navideña" class="carousel-image">
+                        <p class="carousel-caption">Graduación Navideña</p>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagen/E-card Saludo de Navidad Centro de Industria.jpg" alt="Celebración de Fin de Año" class="carousel-image">
+                        <p class="carousel-caption">Celebración de Fin de Año</p>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" id="prev-btn">❮</button>
+                <button class="carousel-btn next" id="next-btn">❯</button>
+            </div>
+        </section>
+
+        <section class="cards-section">
+            <div class="card">
+                <h4>Para los Estudiantes</h4>
+                <p>Que esta Navidad les traiga inspiración para seguir aprendiendo y creciendo profesionalmente.</p>
+            </div>
+            <div class="card">
+                <h4>👨‍🏫 Para los Instructores</h4>
+                <p>Gracias por su dedicación y por hacer posible que cada aprendiz alcance sus metas.</p>
+            </div>
+            <div class="card">
+                <h4>🏢 Para Toda la Comunidad</h4>
+                <p>Juntos formamos una gran familia educativa. ¡Feliz Navidad a todos!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto" class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>SENA - Centro de Industria</h3>
+                <p>Formación profesional integral</p>
+                <p>Dirección: [Dirección del centro]</p>
+                <p>Teléfono: [Número de contacto]</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Útiles</h3>
+                <ul>
+                    <li><a href="#">Portal SENA</a></li>
+                    <li><a href="#">Oferta Educativa</a></li>
+                    <li><a href="#">Bienestar al Aprendiz</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Redes Sociales</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Con cariño, su equipo de instructores</p>
+            <p>¡Que tengan unas fiestas llenas de bendiciones!</p>
+            <p>&copy; 2024 SENA - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

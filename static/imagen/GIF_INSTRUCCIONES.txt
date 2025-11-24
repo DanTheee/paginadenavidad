@@ -1,0 +1,20 @@
+INSTRUCCIONES PARA AGREGAR GIF NAVIDEÑO:
+
+1. Busca un GIF navideño que te guste (puede ser de Santa, renos, nieve, etc.)
+
+2. Guarda el GIF en la carpeta "imagen" con el nombre exacto: navidad.gif
+
+3. Formatos soportados: .gif, .webp (animado)
+
+4. Tamaño recomendado: No muy pesado (máximo 2-3 MB para carga rápida)
+
+5. El GIF se mostrará cuando hagas clic en "🎁 ¡Sorpresa Navideña!"
+
+6. Características del GIF:
+   - Se ajustará automáticamente al contenedor
+   - Máximo 300px de altura
+   - Bordes dorados navideños
+   - Sombra con efecto de brillo
+
+NOTA: Si quieres cambiar el nombre del archivo, edita la línea en index.html:
+<img src="imagen/navidad.gif" alt="GIF Navideño" class="surprise-gif">

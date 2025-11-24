@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Navidad Aprendices SENA!</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="snow-container">
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❄</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+    </div>
+
+    <!-- Decoraciones adicionales -->
+    <div class="decorations">
+        <div class="santa">🎅</div>
+        <div class="reindeer">🦌</div>
+        <div class="gift">🎁</div>
+        <div class="bell">🔔</div>
+    </div>
+
+    <header>
+        <h1 class="main-title">🎄 ¡Feliz Navidad Queridos Aprendices! 🎄</h1>
+    </header>
+
+    <main>
+        <section class="greeting-section">
+            <div class="sena-logo">
+                <img src="{{ url_for('static', filename='imagen/logo-sena-verde-complementario.webp') }}" alt="Logo SENA" class="logo-img">
+            </div>
+            
+            <div class="message-card">
+                <h2>🎅 Mensaje Especial de Navidad 🎅</h2>
+                <p>En esta época tan especial, queremos desearles a todos nuestros aprendices una Navidad llena de:</p>
+                <ul class="wishes-list">
+                    <li>🎁 Alegría y felicidad</li>
+                    <li>⭐ Momentos mágicos en familia</li>
+                    <li>🕊️ Paz y amor</li>
+                    <li>📚 Nuevos conocimientos en el 2024</li>
+                    <li>🌟 Éxito en todos sus proyectos</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="interactive-section">
+            <button id="surprise-btn" class="christmas-btn">🎁 ¡Sorpresa Navideña!</button>
+            <div id="surprise-message" class="surprise-message hidden">
+                <h3>🎉 ¡Sorpresa Navideña! 🎉</h3>
+                <div class="gif-container">
+                    <img src="{{ url_for('static', filename='imagen/fcfe13b89523d4e868adba244610e9d3.gif') }}" alt="GIF Navideño" class="surprise-gif">
+                </div>
+            </div>
+        </section>
+
+        <section class="countdown-section">
+            <h3>⏰ Días para Navidad:</h3>
+            <div id="countdown" class="countdown"></div>
+        </section>
+
+        <section class="gallery-section">
+            <h3>🖼️ Galería Navideña</h3>
+            <div class="carousel-container">
+                <div class="carousel">
+                    <div class="carousel-item active">
+                        <img src="{{ url_for('static', filename='imagen/DRqYWvAXUAUGRBz.jpg') }}" alt="Árbol de Navidad del Centro" class="carousel-image">
+                        <p class="carousel-caption">Árbol de Navidad del Centro</p>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="{{ url_for('static', filename='imagen/untitled.jpg') }}" alt="Graduación Navideña" class="carousel-image">
+                        <p class="carousel-caption">Graduación Navideña</p>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="{{ url_for('static', filename='imagen/E-card Saludo de Navidad Centro de Industria.jpg') }}" alt="Celebración de Fin de Año" class="carousel-image">
+                        <p class="carousel-caption">Celebración de Fin de Año</p>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" id="prev-btn">❮</button>
+                <button class="carousel-btn next" id="next-btn">❯</button>
+            </div>
+        </section>
+
+        <section class="cards-section">
+            <div class="card">
+                <h4>🎓 Para los Estudiantes</h4>
+                <p>Que esta Navidad les traiga inspiración para seguir aprendiendo y creciendo profesionalmente.</p>
+            </div>
+            <div class="card">
+                <h4>👨🏫 Para los Instructores</h4>
+                <p>Gracias por su dedicación y por hacer posible que cada aprendiz alcance sus metas.</p>
+            </div>
+            <div class="card">
+                <h4>🏢 Para Toda la Comunidad</h4>
+                <p>Juntos formamos una gran familia educativa. ¡Feliz Navidad a todos!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>🎄 Con cariño, su equipo de instructores 🎄</p>
+        <p>¡Que tengan unas fiestas llenas de bendiciones!</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
